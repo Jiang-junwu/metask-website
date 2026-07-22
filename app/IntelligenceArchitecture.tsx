@@ -150,7 +150,7 @@ function MetaskCore({ activeNode, synchronized }: { activeNode: IntelligenceNode
       <i className="core-orbit orbit-one" />
       <i className="core-orbit orbit-two" />
       <div className="core-surface">
-        <img src="/metask-symbol-purple.png" alt="" />
+        <img src="./metask-symbol-purple.png" alt="" />
         <strong>METASK CORE</strong>
         <motion.small key={label} initial={{ opacity: 0, y: 4 }} animate={{ opacity: 1, y: 0 }}>
           {label}

@@ -82,7 +82,7 @@ const services = [
 function Mark() {
   return (
     <span className="brand-mark" aria-hidden="true">
-      <img src="/metask-symbol-purple.png" alt="" />
+      <img src="./metask-symbol-purple.png" alt="" />
     </span>
   );
 }
@@ -90,8 +90,8 @@ function Mark() {
 function Wordmark() {
   return (
     <span className="wordmark" role="img" aria-label="METASK">
-      <img className="wordmark-logo wordmark-dark" src="/metask-logo-white.png" alt="" />
-      <img className="wordmark-logo wordmark-light" src="/metask-logo-purple.png" alt="" />
+      <img className="wordmark-logo wordmark-dark" src="./metask-logo-white.png" alt="" />
+      <img className="wordmark-logo wordmark-light" src="./metask-logo-purple.png" alt="" />
     </span>
   );
 }

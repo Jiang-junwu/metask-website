@@ -15,11 +15,11 @@ export function WorkstationHero() {
   return (
     <section className="workstation-hero" aria-label="Metask 新品上市计划智能协同演示">
       <div className="workstation-stage" aria-hidden="true">
-        <img className="workstation-scene" src="/metask-workstation-hero-v2.png" alt="" />
+        <img className="workstation-scene" src="./metask-workstation-hero-v2.png" alt="" />
         <div className="workstation-screen">
           <div className="screen-appbar">
             <div className="screen-app-brand">
-              <img src="/metask-symbol-purple.png" alt="" />
+              <img src="./metask-symbol-purple.png" alt="" />
               <span>METASK</span>
             </div>
             <div className="screen-run-state"><i /> 协同运行中</div>
@@ -49,7 +49,7 @@ export function WorkstationHero() {
               <div className="screen-data-line"><i /></div>
               <div className="screen-core">
                 <span className="screen-core-ring" />
-                <img src="/metask-symbol-white.png" alt="" />
+                <img src="./metask-symbol-white.png" alt="" />
                 <strong>METASK</strong>
                 <small>理解目标 · 组织执行</small>
               </div>
@@ -77,7 +77,7 @@ export function WorkstationHero() {
 
       </div>
       <div className="workstation-brand">
-        <img src="/metask-logo-white.png" alt="METASK" />
+        <img src="./metask-logo-white.png" alt="METASK" />
         <span>ENTERPRISE AI WORK SYSTEM</span>
       </div>
 

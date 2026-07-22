@@ -142,7 +142,7 @@ export function BusinessFlowSection() {
           <div className="core-column">
             <div className="core-radar" aria-label="Metask Core">
               <i /><i /><i />
-              <div className="core-symbol"><img src="/metask-symbol-purple.png" alt="" /></div>
+              <div className="core-symbol"><img src="./metask-symbol-purple.png" alt="" /></div>
               <strong>METASK CORE</strong>
               <small>可用 · 可控 · 进化</small>
             </div>
