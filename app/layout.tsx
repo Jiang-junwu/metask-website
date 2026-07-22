@@ -7,12 +7,16 @@ export async function generateMetadata(): Promise<Metadata> {
   const host = requestHeaders.get("x-forwarded-host") ?? requestHeaders.get("host") ?? "metask.ai";
   const protocol = requestHeaders.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
   const imageUrl = `${protocol}://${host}/og.png`;
-  const title = "Metask｜Enterprise Intelligence System";
-  const description = "Metask 企业 AI 工作系统，将企业分散的经验、知识与流程转化为可执行的智能能力。";
+  const title = "Metask｜Enterprise AI Work System";
+  const description = "Metask 连接企业的数据、知识、流程、工具与人员，推动复杂业务任务从理解、规划到执行与优化形成完整闭环。";
 
   return {
     title,
     description,
+    icons: {
+      icon: "/metask-symbol-purple.png",
+      shortcut: "/metask-symbol-purple.png",
+    },
     openGraph: {
       title,
       description,

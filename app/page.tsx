@@ -1,3 +1,8 @@
+import { ThemeToggle } from "./ThemeToggle";
+import { BusinessFlowSection } from "./BusinessFlowSection";
+import { IntelligenceArchitecture } from "./IntelligenceArchitecture";
+import { OpeningSequence } from "./OpeningSequence";
+
 const capabilities = [
   {
     no: "01",
@@ -15,7 +20,7 @@ const capabilities = [
   },
   {
     no: "03",
-    title: "组织知识沉淀",
+    title: "组织知识复用",
     en: "KNOW-HOW ENGINE",
     copy: "把业务资料、工作方法与最佳实践转化为可追溯、可复用的组织资产。",
     stat: "1,284 项知识资产",
@@ -77,9 +82,16 @@ const services = [
 function Mark() {
   return (
     <span className="brand-mark" aria-hidden="true">
-      <i />
-      <i />
-      <i />
+      <img src="/metask-symbol-purple.png" alt="" />
+    </span>
+  );
+}
+
+function Wordmark() {
+  return (
+    <span className="wordmark" role="img" aria-label="METASK">
+      <img className="wordmark-logo wordmark-dark" src="/metask-logo-white.png" alt="" />
+      <img className="wordmark-logo wordmark-light" src="/metask-logo-purple.png" alt="" />
     </span>
   );
 }
@@ -93,8 +105,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Metask 首页">
-          <Mark />
-          <span>metask</span>
+          <Wordmark />
         </a>
         <nav aria-label="主导航">
           <a href="#capabilities">核心能力</a>
@@ -102,29 +113,30 @@ export default function Home() {
           <a href="#services">企业服务</a>
           <a href="#about">关于我们</a>
         </nav>
-        <a className="header-cta" href="#contact">
-          预约咨询 <Arrow />
-        </a>
+        <div className="header-tools">
+          <ThemeToggle />
+          <a className="header-cta" href="#contact">
+            获取企业方案 <Arrow />
+          </a>
+          <a className="header-cta" href="#contact">
+            预约咨询 <Arrow />
+          </a>
+        </div>
       </header>
 
-      <section className="hero section-grid" id="top">
+      <OpeningSequence />
+
+      <section className="hero overview-hero section-grid" id="overview">
         <div className="hero-glow" />
-        <div className="eyebrow reveal">ENTERPRISE INTELLIGENCE SYSTEM</div>
-        <h1 className="reveal delay-1">
-          企业工作的
-          <br />
-          <span>智能中枢。</span>
-        </h1>
+        <h2 className="overview-heading reveal delay-1">
+          让智能进入<span>真实工作</span>
+        </h2>
         <div className="hero-bottom reveal delay-2">
           <p>
-            Metask 将企业分散的经验、知识与流程，
+            Metask 连接企业的数据、知识、流程、工具与人员，
             <br />
-            转化为可理解、可调用、可执行的智能能力。
+            推动复杂业务任务从理解、规划到执行与优化形成完整闭环。
           </p>
-          <div className="hero-actions">
-            <a className="button primary" href="#contact">获取企业方案 <Arrow /></a>
-            <a className="button quiet" href="#capabilities">了解核心能力</a>
-          </div>
         </div>
 
         <div className="intelligence-console reveal delay-3" aria-label="Metask 企业任务中心界面示意">
@@ -189,18 +201,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="intro section-grid">
-        <div className="section-index">01 — INTELLIGENCE</div>
-        <h2>真正有价值的 AI，<br />必须进入<span>真实业务</span>。</h2>
-        <p>从模型接入、权限治理到知识沉淀与业务连接，Metask 为企业建立一套可用、可控、持续进化的 AI 工作底座。</p>
-        <div className="orbit" aria-hidden="true"><div className="orbit-core"><Mark /></div><i /><i /><i /></div>
-      </section>
+      <BusinessFlowSection />
 
       <section className="capabilities section-grid" id="capabilities">
-        <div className="section-index">02 — CORE CAPABILITIES</div>
         <div className="section-heading">
           <h2>让 AI 可用，<br />也让企业始终拥有掌控力。</h2>
-          <p>统一的智能底座，让团队在明确边界内安全使用 AI，并把每一次工作转化为组织能力。</p>
+          <p>统一的智能底座，让团队在明确边界内安全使用 AI，让经验更好地沉淀、复用与协同。</p>
         </div>
         <div className="capability-list">
           {capabilities.map((item) => (
@@ -215,33 +221,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="architecture section-grid">
-        <div className="section-index">03 — ARCHITECTURE</div>
-        <div className="architecture-copy">
-          <span className="mini-label">ENTERPRISE INTELLIGENCE ARCHITECTURE</span>
-          <h2>全域协同的<br />智能架构</h2>
-          <p>Know-how Engine 是智能中枢，任务智能流是运行机制，四层架构是系统底座。</p>
-        </div>
-        <div className="stack-diagram" aria-label="Metask 四层智能架构">
-          {[
-            ["04", "EXECUTION", "执行层", "推动任务完成并创造业务价值"],
-            ["03", "WORKFLOW", "流程层", "连接团队、系统与执行路径"],
-            ["02", "TASK", "任务层", "理解目标，组织工作"],
-            ["01", "DATA & KNOWLEDGE", "数据与知识层", "沉淀企业信息，构建智能基础"],
-          ].map((layer) => (
-            <div className="layer" key={layer[0]}>
-              <span>{layer[0]}</span><b>{layer[1]}</b><strong>{layer[2]}</strong><p>{layer[3]}</p><i />
-            </div>
-          ))}
-          <div className="engine"><Mark /><span>KNOW-HOW<br />ENGINE</span></div>
-        </div>
-      </section>
+      <IntelligenceArchitecture />
 
       <section className="products section-grid" id="products">
-        <div className="section-index">04 — MODULAR INTELLIGENCE</div>
         <div className="section-heading">
-          <h2>不是单点工具，<br />而是一套<span>可组合</span>的企业智能系统。</h2>
-          <p>四款产品覆盖模型接入、开发协作、确定性工具与智能工作空间，共同承载企业 AI 能力。</p>
+          <h2>不是单点工具，<br />而是一套<span>可组合</span>的<br />企业智能系统。</h2>
+          <p className="product-positioning">为不同角色，提供<br /><strong>恰到好处的 AI 能力</strong></p>
         </div>
         <div className="product-grid">
           {products.map((product) => (
@@ -257,10 +242,8 @@ export default function Home() {
       </section>
 
       <section className="services section-grid" id="services">
-        <div className="section-index">05 — ENTERPRISE SERVICES</div>
         <div className="services-lead">
-          <span className="mini-label">FROM ALIGNMENT TO EXECUTION</span>
-          <h2>从认知到落地，<br />陪伴企业完成 AI 化升级。</h2>
+          <h2>从认知到落地，<br />陪伴企业完成<br />AI 化升级。</h2>
           <a className="text-link" href="#contact">讨论你的业务场景 <Arrow /></a>
         </div>
         <div className="service-list">
@@ -271,28 +254,77 @@ export default function Home() {
       </section>
 
       <section className="about section-grid" id="about">
-        <div className="section-index">06 — ABOUT METASK</div>
         <div className="about-statement">
-          <span className="mini-label">METASK · HANGZHOU · AI FOR ENTERPRISE</span>
-          <h2>让技术进入业务，<br />让经验沉淀为能力。</h2>
-          <p>元任务 Metask 立足杭州，面向企业真实业务场景，推动成熟的 AI 工程能力转化为可部署、可复制、可规模化的企业解决方案。</p>
+          <h2>让技术进入业务，<br />让团队持续增强能力。</h2>
+          <p>元任务 Metask 立足杭州，面向企业真实业务场景，推动成熟的 AI 工程能力转化为<span className="nowrap">可部署、可复制、可规模化</span>的企业解决方案。</p>
         </div>
         <div className="beliefs">
-          <div><small>MISSION · 使命</small><strong>让 AI 真正成为企业生产力</strong></div>
-          <div><small>VISION · 愿景</small><strong>让每一家企业都拥有自己的 AI 能力</strong></div>
+          <article className="belief-card belief-mission">
+            <div className="belief-visual mission-visual" aria-hidden="true">
+              <div className="mission-sources">
+                <span><i />业务任务</span>
+                <span><i />企业知识</span>
+                <span><i />系统工具</span>
+              </div>
+              <div className="mission-rail"><i /></div>
+              <div className="mission-core">
+                <span className="mission-core-layer" />
+                <Mark />
+                <b>METASK</b>
+                <em>智能执行</em>
+              </div>
+              <div className="mission-rail mission-rail-out"><i /></div>
+              <div className="mission-result">
+                <span>✓</span>
+                <b>业务结果</b>
+                <em>持续优化</em>
+              </div>
+            </div>
+            <div className="belief-copy">
+              <small>MISSION · 使命</small>
+              <strong>让 AI 真正成为企业生产力</strong>
+              <p>让智能能力进入任务、流程与执行，持续产生可衡量的业务结果。</p>
+            </div>
+          </article>
+
+          <article className="belief-card belief-vision">
+            <div className="belief-visual vision-visual" aria-hidden="true">
+              <div className="vision-capability">
+                <Mark />
+                <b>企业 AI 能力</b>
+                <span>统一底座 · 专属运行</span>
+              </div>
+              <div className="vision-connection"><i /><i /><i /></div>
+              <div className="vision-enterprises">
+                {["制造", "零售", "专业服务"].map((industry, index) => (
+                  <div className={`enterprise-pod pod-${index + 1}`} key={industry}>
+                    <div className="enterprise-stack"><i /><i /><i /><b>{index + 1}</b></div>
+                    <strong>{industry}企业</strong>
+                    <span>专属智能系统</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="belief-copy">
+              <small>VISION · 愿景</small>
+              <strong>让每一家企业都拥有自己的 AI 能力</strong>
+              <p>基于企业自身知识、权限与流程，构建能够长期运行的智能工作系统。</p>
+            </div>
+          </article>
         </div>
       </section>
 
       <section className="contact section-grid" id="contact">
-        <div className="contact-orb" aria-hidden="true"><Mark /></div>
+        <div className="contact-orb" aria-hidden="true" />
+        <div className="contact-mark" aria-hidden="true"><Mark /></div>
         <span className="mini-label">CONTACT METASK</span>
         <h2>一起，把企业 Know-how<br />变成<span>可执行的智能能力。</span></h2>
         <a className="button contact-button" href="mailto:bd@metask.ai">bd@metask.ai <Arrow /></a>
       </section>
 
       <footer>
-        <a className="brand" href="#top"><Mark /><span>metask</span></a>
-        <p>Enterprise Intelligence System</p>
+        <a className="brand" href="#top"><Wordmark /></a>
+        <p>Enterprise AI Work System</p>
         <div><span>© Metask. All rights reserved.</span><span>元任务 · 杭州</span></div>
       </footer>
     </main>
