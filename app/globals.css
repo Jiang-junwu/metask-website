@@ -1991,3 +1991,201 @@ html[data-theme="light"] .about-statement > p {
     aspect-ratio: auto;
   }
 }
+
+/* Complete dark theme for light visualization modules */
+html[data-theme="dark"] .business-flow,
+html[data-theme="dark"] .intelligence-architecture {
+  color: #f1f3ee;
+}
+
+html[data-theme="dark"] .business-flow::before,
+html[data-theme="dark"] .intelligence-architecture::before {
+  border-color: rgba(255,255,255,.075);
+  background:
+    linear-gradient(rgba(179,88,216,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(179,88,216,.045) 1px, transparent 1px),
+    radial-gradient(circle at 74% 46%, rgba(138,78,209,.16), transparent 31%),
+    #0f1115;
+  background-size: 50px 50px, 50px 50px, auto, auto;
+}
+
+html[data-theme="dark"] .business-flow-copy h2,
+html[data-theme="dark"] .intelligence-architecture-copy h2 {
+  color: #f1f3ee;
+}
+html[data-theme="dark"] .business-flow-copy h2 span,
+html[data-theme="dark"] .intelligence-architecture-copy h2 span {
+  color: #aa91c5;
+}
+html[data-theme="dark"] .business-flow-copy > p,
+html[data-theme="dark"] .intelligence-architecture-copy > p {
+  color: #9a9fa8;
+}
+
+html[data-theme="dark"] .flow-visualization,
+html[data-theme="dark"] .architecture-system,
+html[data-theme="dark"] .belief-card {
+  border-color: rgba(194,151,238,.15);
+  background: rgba(17,18,25,.92);
+  box-shadow: 0 28px 76px rgba(0,0,0,.34), 0 0 54px rgba(75,45,181,.08);
+}
+
+html[data-theme="dark"] .flow-visualization-head,
+html[data-theme="dark"] .architecture-system-head {
+  border-color: rgba(255,255,255,.075);
+  color: #858b96;
+}
+html[data-theme="dark"] .flow-live,
+html[data-theme="dark"] .architecture-system-head small,
+html[data-theme="dark"] .lane-label,
+html[data-theme="dark"] .intelligence-node-copy small {
+  color: #777d88;
+}
+
+html[data-theme="dark"] .business-node,
+html[data-theme="dark"] .intelligence-node {
+  border-color: rgba(255,255,255,.09);
+  background: rgba(24,25,34,.86);
+  color: #e8e9ed;
+  box-shadow: 0 10px 28px rgba(0,0,0,.2);
+}
+html[data-theme="dark"] .business-node:hover,
+html[data-theme="dark"] .business-node:focus-visible,
+html[data-theme="dark"] .business-node.active,
+html[data-theme="dark"] .intelligence-node:hover,
+html[data-theme="dark"] .intelligence-node:focus-visible,
+html[data-theme="dark"] .intelligence-node.active {
+  border-color: rgba(179,88,216,.5);
+  background: rgba(31,30,43,.98);
+  box-shadow: 0 14px 34px rgba(0,0,0,.3), 0 0 0 3px rgba(138,78,209,.08);
+}
+html[data-theme="dark"] .business-node-icon,
+html[data-theme="dark"] .intelligence-node-icon {
+  border-color: rgba(179,88,216,.2);
+  background: rgba(138,78,209,.15);
+  color: #c9a6f1;
+}
+html[data-theme="dark"] .business-node-copy small,
+html[data-theme="dark"] .intelligence-node-copy > span {
+  color: #858a94;
+}
+html[data-theme="dark"] .intelligence-node-copy strong {
+  color: #eef0f3;
+}
+
+html[data-theme="dark"] .flow-lane::before,
+html[data-theme="dark"] .business-node::after,
+html[data-theme="dark"] .process-line {
+  background: rgba(255,255,255,.12);
+}
+html[data-theme="dark"] .architecture-line-base {
+  stroke: rgba(218,203,235,.16);
+}
+html[data-theme="dark"] .core-column::before,
+html[data-theme="dark"] .core-column::after,
+html[data-theme="dark"] .process-column::after {
+  opacity: .72;
+}
+html[data-theme="dark"] .architecture-canvas::before,
+html[data-theme="dark"] .architecture-canvas::after,
+html[data-theme="dark"] .core-radar > i,
+html[data-theme="dark"] .core-orbit {
+  border-color: rgba(179,88,216,.18);
+}
+
+html[data-theme="dark"] .core-radar,
+html[data-theme="dark"] .core-surface {
+  border-color: rgba(179,88,216,.3);
+  background: radial-gradient(circle at 38% 28%, #252033 0, #191722 58%, #12131a 100%);
+  box-shadow: inset 0 0 30px rgba(179,88,216,.08), 0 18px 48px rgba(0,0,0,.34), 0 0 34px rgba(138,78,209,.14);
+}
+html[data-theme="dark"] .metask-core.synchronized .core-surface {
+  border-color: rgba(179,88,216,.56);
+  box-shadow: inset 0 0 30px rgba(179,88,216,.1), 0 18px 48px rgba(0,0,0,.38), 0 0 42px rgba(138,78,209,.22);
+}
+html[data-theme="dark"] .core-radar strong,
+html[data-theme="dark"] .core-surface strong {
+  color: #c9a6f1;
+}
+html[data-theme="dark"] .core-radar small,
+html[data-theme="dark"] .core-surface small {
+  color: #8e8798;
+}
+
+html[data-theme="dark"] .process-step > span {
+  border-color: rgba(255,255,255,.14);
+  background: #191a22;
+  color: #898e98;
+}
+html[data-theme="dark"] .process-step > small,
+html[data-theme="dark"] .process-step > strong {
+  color: #818690;
+}
+html[data-theme="dark"] .process-step.active > strong,
+html[data-theme="dark"] .process-step.inspecting > strong {
+  color: #d5b8f1;
+}
+html[data-theme="dark"] .process-step em {
+  border-color: rgba(179,88,216,.22);
+  background: #1b1b25;
+  color: #b4b0ba;
+  box-shadow: 0 12px 30px rgba(0,0,0,.32);
+}
+
+html[data-theme="dark"] .flow-detail-panel,
+html[data-theme="dark"] .architecture-detail {
+  border-color: rgba(179,88,216,.17);
+  background: linear-gradient(105deg, rgba(26,24,36,.98), rgba(20,20,29,.96));
+}
+html[data-theme="dark"] .flow-detail-panel strong,
+html[data-theme="dark"] .architecture-detail strong {
+  color: #ececf0;
+}
+html[data-theme="dark"] .flow-detail-panel p,
+html[data-theme="dark"] .architecture-detail p,
+html[data-theme="dark"] .flow-foundation {
+  color: #8c919a;
+}
+
+html[data-theme="dark"] .belief-visual {
+  border-color: rgba(255,255,255,.075);
+  background:
+    linear-gradient(rgba(179,88,216,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(179,88,216,.045) 1px, transparent 1px),
+    radial-gradient(circle at 50% 48%, rgba(138,78,209,.18), transparent 50%),
+    #111219;
+  background-size: 34px 34px, 34px 34px, auto, auto;
+}
+html[data-theme="dark"] .belief-copy small,
+html[data-theme="dark"] .belief-copy p,
+html[data-theme="dark"] .mission-core em,
+html[data-theme="dark"] .mission-result em,
+html[data-theme="dark"] .vision-capability > span,
+html[data-theme="dark"] .enterprise-pod > span {
+  color: #898e98;
+}
+html[data-theme="dark"] .belief-copy strong,
+html[data-theme="dark"] .mission-result b,
+html[data-theme="dark"] .enterprise-pod {
+  color: #eef0f3;
+}
+html[data-theme="dark"] .mission-sources span,
+html[data-theme="dark"] .mission-result,
+html[data-theme="dark"] .mission-core,
+html[data-theme="dark"] .vision-capability {
+  border-color: rgba(179,88,216,.2);
+  background: linear-gradient(145deg, rgba(31,30,43,.96), rgba(20,20,29,.98));
+  color: #c9a6f1;
+  box-shadow: 0 14px 32px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.045);
+}
+html[data-theme="dark"] .mission-sources span {
+  color: #a3a7af;
+}
+html[data-theme="dark"] .mission-result > span {
+  border-color: rgba(179,88,216,.22);
+  background: rgba(138,78,209,.16);
+  color: #c9a6f1;
+}
+html[data-theme="dark"] .enterprise-stack i:nth-child(3) {
+  background: linear-gradient(145deg, #292438, #171821);
+}
