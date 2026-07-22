@@ -29,8 +29,9 @@ export function ThemeToggle() {
       aria-label={theme === "dark" ? "切换为浅色主题" : "切换为深色主题"}
       title={theme === "dark" ? "切换为浅色主题" : "切换为深色主题"}
     >
-      <span className="theme-toggle-orbit" aria-hidden="true"><i /></span>
-      <span>{theme === "dark" ? "浅色" : "深色"}</span>
+      <span className="theme-toggle-icon" aria-hidden="true">
+        {theme === "dark" ? "☀" : "☾"}
+      </span>
     </button>
   );
 }
